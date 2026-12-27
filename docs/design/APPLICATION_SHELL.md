@@ -1,0 +1,5 @@
+# Application Shell & Navigation Architecture
+
+- **Global Shell ([app-shell.tsx](file:///d:/Project/Accounting%20ERP/src/components/layout/app-shell.tsx)):** Sticky `Header`, collapsible `Sidebar` (desktop) + slide-over drawer (mobile), `PageContainer`, and `ToastViewport`.
+- **Sidebar ([sidebar.tsx](file:///d:/Project/Accounting%20ERP/src/components/navigation/sidebar.tsx)) & Config ([nav-config.ts](file:///d:/Project/Accounting%20ERP/src/lib/navigation/nav-config.ts)):** Organized into 8 groups: Overview, Accounting, Sales, Purchases, Banking, Business Management, Financial Management, and Administration. Unfinished modules display `P3`/`P4` badges and route to [page.tsx](file:///d:/Project/Accounting%20ERP/src/app/%5B...slug%5D/page.tsx) placeholders.
+- **Header ([header.tsx](file:///d:/Project/Accounting%20ERP/src/components/navigation/header.tsx)):** Sidebar toggle, Breadcrumbs, `/` Global Search palette, Company Selector, Notifications dropdown, Help popover, Theme Switcher, and User Profile menu.

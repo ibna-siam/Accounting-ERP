@@ -1,0 +1,729 @@
+{
+  "version": 1,
+  "targets": [
+    "src/styles/tokens.css",
+    "src/components/navigation/sidebar.tsx",
+    "src/components/navigation/header.tsx",
+    "src/components/dashboard/executive-dashboard.tsx",
+    "src/components/ui/data-table.tsx",
+    "src/components/ui/badge.tsx",
+    "src/components/financial/money-display.tsx",
+    "src/components/ui/states.tsx",
+    "src/app/banking/transactions/page.tsx",
+    "src/app/sales/orders/page.tsx",
+    "src/app/sales/returns/page.tsx",
+    "src/app/consolidation/page.tsx",
+    "src/components/contacts/contacts-workspace.tsx",
+    "src/app/[...slug]/page.tsx"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "src/styles/tokens.css",
+      "file": "src/styles/tokens.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/navigation/sidebar.tsx",
+      "file": "src/components/navigation/sidebar.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 22,
+      "file": "src/components/navigation/sidebar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 42,
+      "file": "src/components/navigation/sidebar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick toggleSidebar",
+      "line": 51,
+      "file": "src/components/navigation/sidebar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 76,
+      "file": "src/components/navigation/sidebar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileOpen",
+      "line": 141,
+      "file": "src/components/navigation/sidebar.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 21,
+      "file": "src/components/navigation/sidebar.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/navigation/header.tsx",
+      "file": "src/components/navigation/header.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMobileNavOpen",
+      "line": 65,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSearchOpen",
+      "line": 75,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick cycleMenu",
+      "line": 107,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setActiveCompanyId",
+      "line": 123,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick cycleMenu",
+      "line": 150,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick cycleMenu",
+      "line": 176,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setTheme",
+      "line": 188,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick cycleMenu",
+      "line": 210,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick cycleMenu",
+      "line": 237,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setOpenMenu",
+      "line": 258,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setOpenMenu",
+      "line": 265,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setOpenMenu",
+      "line": 272,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSearchOpen",
+      "line": 286,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick e.stopPropagation",
+      "line": 290,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setSearchQuery",
+      "line": 298,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick router.push",
+      "line": 310,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 90,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/account",
+      "line": 257,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/login",
+      "line": 264,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/admin/settings",
+      "line": 271,
+      "file": "src/components/navigation/header.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/dashboard/executive-dashboard.tsx",
+      "file": "src/components/dashboard/executive-dashboard.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setLockDialogOpen",
+      "line": 260,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClose setLockDialogOpen",
+      "line": 536,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onConfirm pushToast",
+      "line": 537,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "incomeGrad",
+      "line": 347,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "expenseGrad",
+      "line": 351,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/accounting/journal-entries",
+      "line": 229,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/sales/invoices",
+      "line": 235,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/accounting/chart-of-accounts",
+      "line": 263,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/accounting/journal-entries",
+      "line": 434,
+      "file": "src/components/dashboard/executive-dashboard.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/data-table.tsx",
+      "file": "src/components/ui/data-table.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setQuery",
+      "line": 116,
+      "file": "src/components/ui/data-table.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange toggleAll",
+      "line": 151,
+      "file": "src/components/ui/data-table.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick toggleSort",
+      "line": 165,
+      "file": "src/components/ui/data-table.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange toggleOne",
+      "line": 198,
+      "file": "src/components/ui/data-table.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onPageChange setPage",
+      "line": 230,
+      "file": "src/components/ui/data-table.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/badge.tsx",
+      "file": "src/components/ui/badge.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/financial/money-display.tsx",
+      "file": "src/components/financial/money-display.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onChange",
+      "line": 77,
+      "file": "src/components/financial/money-display.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onChange",
+      "line": 101,
+      "file": "src/components/financial/money-display.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setPeriod",
+      "line": 121,
+      "file": "src/components/financial/money-display.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ui/states.tsx",
+      "file": "src/components/ui/states.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onRetry",
+      "line": 58,
+      "file": "src/components/ui/states.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onPageChange",
+      "line": 103,
+      "file": "src/components/ui/states.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onPageChange",
+      "line": 115,
+      "file": "src/components/ui/states.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/banking/transactions/page.tsx",
+      "file": "src/app/banking/transactions/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick inspectCandidates",
+      "line": 183,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleExclude",
+      "line": 186,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleUnmatch",
+      "line": 192,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleMatch",
+      "line": 229,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCounterpartAccountId",
+      "line": 247,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleCategorizeAndPost",
+      "line": 254,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSelectedTx",
+      "line": 257,
+      "file": "src/app/banking/transactions/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/sales/orders/page.tsx",
+      "file": "src/app/sales/orders/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleCreateOrder",
+      "line": 145,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCustomerId",
+      "line": 149,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setWarehouseId",
+      "line": 155,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setOrderDate",
+      "line": 158,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setDescription",
+      "line": 159,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setQuantityOrdered",
+      "line": 160,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setUnitPrice",
+      "line": 161,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleOrderAction",
+      "line": 200,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleOrderAction",
+      "line": 205,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleOrderAction",
+      "line": 210,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleOrderAction",
+      "line": 216,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/sales/fulfillment",
+      "line": 132,
+      "file": "src/app/sales/orders/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/sales/returns/page.tsx",
+      "file": "src/app/sales/returns/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleCreateRma",
+      "line": 146,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCustomerId",
+      "line": 150,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setRequestDate",
+      "line": 153,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setReturnReason",
+      "line": 154,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setRestockingFeePercent",
+      "line": 155,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setDescription",
+      "line": 156,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setOriginalQuantity",
+      "line": 157,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setRequestedQuantity",
+      "line": 158,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setUnitPrice",
+      "line": 159,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleAction",
+      "line": 200,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleAction",
+      "line": 205,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/sales/returns/refunds",
+      "line": 125,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/sales/returns/reports",
+      "line": 130,
+      "file": "src/app/sales/returns/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/consolidation/page.tsx",
+      "file": "src/app/consolidation/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit createGroup",
+      "line": 83,
+      "file": "src/app/consolidation/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCode",
+      "line": 84,
+      "file": "src/app/consolidation/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setName",
+      "line": 85,
+      "file": "src/app/consolidation/page.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick viewStatements",
+      "line": 92,
+      "file": "src/app/consolidation/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/contacts/contacts-workspace.tsx",
+      "file": "src/components/contacts/contacts-workspace.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onCreate async",
+      "line": 126,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setShowCreate",
+      "line": 251,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit onCreate",
+      "line": 283,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setContactType",
+      "line": 291,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setDisplayName",
+      "line": 301,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setLegalName",
+      "line": 307,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setPrimaryEmail",
+      "line": 313,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setPrimaryPhone",
+      "line": 318,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setTaxId",
+      "line": 323,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setDefaultCurrency",
+      "line": 328,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange toggleRole",
+      "line": 342,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange toggleRole",
+      "line": 347,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange toggleRole",
+      "line": 352,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setNotes",
+      "line": 360,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setSearch",
+      "line": 379,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setRoleFilter",
+      "line": 385,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setTypeFilter",
+      "line": 398,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setStatusFilter",
+      "line": 409,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick loadContacts",
+      "line": 417,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onPageChange loadContacts",
+      "line": 437,
+      "file": "src/components/contacts/contacts-workspace.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/[...slug]/page.tsx",
+      "file": "src/app/[...slug]/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 51,
+      "file": "src/app/[...slug]/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/accounting/chart-of-accounts",
+      "line": 57,
+      "file": "src/app/[...slug]/page.tsx"
+    }
+  ]
+}
